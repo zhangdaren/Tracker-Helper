@@ -1,0 +1,5 @@
+{
+  "name": "Excel to Firefly JSON Converter",
+  "description": "A utility tool to convert Excel-pasted tracking data into structured JSON for Firefly analytics configuration.",
+  "requestFramePermissions": []
+}
