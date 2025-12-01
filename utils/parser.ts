@@ -45,7 +45,7 @@ export const parseExcelData = (input: string): OutputItem[] => {
       // 2. Extract query params, excluding 'appkey'
       const query: Record<string, string> = {};
       urlObj.searchParams.forEach((value, key) => {
-        if(!['appkey', 'luckyType', 'actType'].includes(key))
+        if(!['appkey', 'luckyType', 'actType'].includes(key)){
           query[key] = value;
         }
       });
